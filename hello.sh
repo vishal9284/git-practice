@@ -1,5 +1,5 @@
 #!/bin/bash
-echo "Hello Main Branch"
+echo "Hello DevOps Engineer - Main and Feature"
 echo "Learning Git and GitHub"
 echo "I am learning DevOps"
 echo "Learning Git Pull and Fetch"
