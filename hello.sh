@@ -2,3 +2,4 @@
 echo "Hello DevOps Engineer"
 echo "Learning Git and GitHub"
 echo "I am learning DevOps"
+echo "Learning Git Pull and Fetch"
