@@ -1,2 +1,0 @@
-this is Git Revert practice 
-i am learning DevoPs 
