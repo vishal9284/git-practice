@@ -1,5 +1,5 @@
 #!/bin/bash
-echo "Hello Feature Branch "
+echo "Hello Feature Updated"
 echo "Learning Git and GitHub"
 echo "I am learning DevOps"
 echo "Learning Git Pull and Fetch"
