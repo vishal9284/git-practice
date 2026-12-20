@@ -1,5 +1,5 @@
 #!/bin/bash
-echo "Hello Main Updated"
+echo "Hello DevOps Engineer - Conflict Resolved"
 echo "Learning Git and GitHub"
 echo "I am learning DevOps"
 echo "Learning Git Pull and Fetch"
