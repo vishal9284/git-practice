@@ -14,4 +14,4 @@ jobs:
         uses: actions/checkout@v6
 
       - name: Run Shell Script
-        run: bash wrongfile.sh
+        run: bash hello.sh
