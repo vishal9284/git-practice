@@ -13,5 +13,8 @@ jobs:
       - name: Checkout Code
         uses: actions/checkout@v6
 
+      - name: Check Repository Files
+        run: ls -l
+
       - name: Run Shell Script
         run: bash hello.sh
